@@ -12,3 +12,4 @@
 | 06 | Four card feature section | [code](./06-four-card-feature-section) | [live](https://skipio777.github.io/frontend-challenge/06-four-card-feature-section/) |
 | 07 | Results summary component | [code](./07-results-summary-component) | [live](https://skipio777.github.io/frontend-challenge/07-results-summary-component/) |
 | 08 | Stats preview card component | [code](./08-stats-preview-card-component) | [live](https://skipio777.github.io/frontend-challenge/08-stats-preview-card-component/) |
+| 09 | Social proof section | [code](./09-social-proof-section) | [live](https://skipio777.github.io/frontend-challenge/09-social-proof-section/) |
