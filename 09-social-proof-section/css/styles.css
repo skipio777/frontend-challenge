@@ -19,9 +19,8 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 80px 24px;
   min-height: 100vh;
-  font-family: "League Spartan", sans-serif;
+  padding: 80px 24px;
   background-image:
     url("../images/bg-pattern-top-mobile.svg"),
     url("../images/bg-pattern-bottom-mobile.svg");
@@ -29,10 +28,10 @@ body {
     top left,
     bottom right;
   background-repeat: no-repeat;
+  font-family: "League Spartan", sans-serif;
 }
 p {
   font-size: 1.0625rem;
-  color: var(--white);
 }
 main {
   display: flex;
@@ -106,7 +105,6 @@ header {
 .testimonial-cards {
   display: flex;
   flex-direction: column;
-  align-items: center;
   padding: 0;
   gap: 16px;
   width: 100%;
@@ -136,9 +134,9 @@ header {
 }
 .user-name {
   font-weight: 700;
+  color: var(--white);
 }
 .user-info {
-  font-weight: 400;
   color: var(--pink-400);
 }
 .user-comment {
@@ -163,7 +161,7 @@ header {
   }
   .rating-card {
     flex-direction: row;
-    justify-content: left;
+    justify-content: flex-start;
     padding: 16px 35.5px;
     gap: 32px;
     height: 49px;
@@ -180,14 +178,13 @@ header {
   main {
     justify-content: space-between;
     padding: 0;
-    max-width: 1110px;
     width: 100%;
+    max-width: 1110px;
     min-height: 568px;
   }
   .container-top {
     flex-direction: row;
     justify-content: space-between;
-    align-content: center;
   }
   header {
     text-align: left;
@@ -204,20 +201,15 @@ header {
     width: 446px;
   }
   .rating-card:nth-child(1) {
-    align-self: flex-end;
     margin-right: 96px;
   }
   .rating-card:nth-child(2) {
-    align-self: flex-end;
-    margin-left: 48px;
-    margin-right: 48px;
+    margin: 0 48px;
   }
   .rating-card:nth-child(3) {
-    align-self: flex-end;
     margin-left: 96px;
   }
   .testimonial-cards {
-    display: flex;
     flex-direction: row;
     justify-content: space-between;
   }
@@ -225,16 +217,13 @@ header {
     max-width: 350px;
   }
   .testimonial-card:nth-child(1) {
-    align-self: flex-start;
     margin-bottom: 32px;
   }
   .testimonial-card:nth-child(2) {
-    align-self: flex-start;
     margin-top: 16px;
     margin-bottom: 16px;
   }
   .testimonial-card:nth-child(3) {
-    align-self: flex-start;
     margin-top: 32px;
   }
 }
