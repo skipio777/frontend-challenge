@@ -164,7 +164,77 @@ header {
   .rating-card {
     flex-direction: row;
     justify-content: left;
-    padding: 16px 32px;
+    padding: 16px 35.5px;
     gap: 32px;
+    height: 49px;
+  }
+}
+@media (min-width: 1440px) {
+  body {
+    padding: 116px 165px;
+    background-image:
+      url("../images/bg-pattern-top-desktop.svg"),
+      url("../images/bg-pattern-bottom-desktop.svg");
+  }
+
+  main {
+    justify-content: space-between;
+    padding: 0;
+    max-width: 1110px;
+    width: 100%;
+    min-height: 568px;
+  }
+  .container-top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+  }
+  header {
+    text-align: left;
+    max-width: 445px;
+  }
+  .header-title {
+    margin: 0;
+  }
+  .rating-cards {
+    max-width: 542px;
+  }
+  .rating-card {
+    padding: 16px 32px;
+    width: 446px;
+  }
+  .rating-card:nth-child(1) {
+    align-self: flex-end;
+    margin-right: 96px;
+  }
+  .rating-card:nth-child(2) {
+    align-self: flex-end;
+    margin-left: 48px;
+    margin-right: 48px;
+  }
+  .rating-card:nth-child(3) {
+    align-self: flex-end;
+    margin-left: 96px;
+  }
+  .testimonial-cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .testimonial-card {
+    max-width: 350px;
+  }
+  .testimonial-card:nth-child(1) {
+    align-self: flex-start;
+    margin-bottom: 32px;
+  }
+  .testimonial-card:nth-child(2) {
+    align-self: flex-start;
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+  .testimonial-card:nth-child(3) {
+    align-self: flex-start;
+    margin-top: 32px;
   }
 }
