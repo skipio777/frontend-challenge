@@ -50,6 +50,9 @@ p {
   color: var(--white);
 }
 
+.scroll-lock {
+  overflow: hidden;
+}
 .navbar-text {
   font-size: 0.875rem;
   font-weight: 500;
