@@ -27,8 +27,8 @@ body {
   font-family: "Inter", sans-serif;
 }
 header {
-  display: flex;
   position: relative;
+  display: flex;
   justify-content: space-between;
   padding: 24px;
   width: 100%;
@@ -50,9 +50,6 @@ p {
   color: var(--white);
 }
 
-.scroll-lock {
-  overflow: hidden;
-}
 .navbar-text {
   font-size: 0.875rem;
   font-weight: 500;
@@ -66,6 +63,12 @@ p {
 .navbar-button-close {
   display: none;
 }
+.is-open .navbar-button-close {
+  display: block;
+}
+.is-open .navbar-button-menu {
+  display: none;
+}
 .navbar-button:hover {
   opacity: 0.6;
 }
@@ -74,10 +77,10 @@ p {
   outline: solid 3px var(--white);
 }
 .navbar-panel {
-  display: none;
   position: absolute;
+  display: none;
   top: 73px;
-  left: 0px;
+  left: 0;
   flex-direction: column;
   justify-content: center;
   padding: 32px;
@@ -85,13 +88,14 @@ p {
   min-height: 342px;
   background-color: var(--blue-700);
 }
+.is-open .navbar-panel {
+  display: flex;
+}
 .navbar-menu {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   text-align: center;
   padding: 0;
-  width: 100%;
   list-style: none;
 }
 .navbar-link {
@@ -110,29 +114,27 @@ p {
   display: none;
   position: fixed;
   top: 73px;
-  left: 0px;
-  right: 0px;
-  bottom: 0px;
+  left: 0;
+  right: 0;
+  bottom: 0;
   background-color: hsl(0, 0%, 0%, 25%);
+}
+.is-open .navbar-overlay {
+  display: block;
 }
 .container-stat {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 100%;
 }
 .stat-header {
-  display: flex;
-  flex-direction: column;
   padding: 56px 32px;
   width: 100%;
-  min-height: 328px;
 }
 .stat-header-content {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  width: 100%;
 }
 .stat-header-title {
   font-size: 2.75rem;
@@ -144,18 +146,6 @@ p {
 .stat-header-description {
   font-size: 1.0625rem;
   line-height: 1.65;
-}
-.is-open .navbar-panel {
-  display: flex;
-}
-.is-open .navbar-overlay {
-  display: block;
-}
-.is-open .navbar-button-close {
-  display: block;
-}
-.is-open .navbar-button-menu {
-  display: none;
 }
 
 .stat-content {
@@ -171,7 +161,6 @@ p {
   display: flex;
   justify-content: space-between;
   padding: 4px 0;
-  width: 100%;
 }
 .stat-content-icon {
   width: 32px;
@@ -184,7 +173,6 @@ p {
 .stat-content-description {
   display: flex;
   flex-direction: column;
-  width: 100%;
 }
 .stat-content-description-title {
   font-size: 1.0625rem;
@@ -198,17 +186,14 @@ p {
 .footer-content {
   display: flex;
   flex-direction: column;
-  width: 100%;
 }
-.footer-content-text-top {
+.footer-content-text {
   font-size: 0.875rem;
   font-weight: 500;
   line-height: 1.42;
 }
-.footer-content-text-bottom {
-  font-size: 0.875rem;
-  font-weight: 500;
-  line-height: 1.42;
+.scroll-lock {
+  overflow: hidden;
 }
 
 @media (min-width: 768px) {
@@ -229,8 +214,8 @@ p {
     font-size: 3.75rem;
   }
   .navbar-panel {
-    justify-content: flex-start;
     position: fixed;
+    justify-content: flex-start;
     left: auto;
     right: 0;
     bottom: 0;
@@ -238,7 +223,6 @@ p {
     width: 396px;
   }
   .navbar-menu {
-    justify-content: right;
     text-align: right;
   }
   .stat-content {
@@ -248,7 +232,6 @@ p {
     border-left: solid 1px var(--blue-400);
   }
   .footer-content {
-    display: flex;
     flex-direction: row;
     justify-content: space-between;
   }

@@ -1,4 +1,4 @@
-const body = document.querySelector("body");
+const body = document.body;
 const header = document.querySelector("header");
 const navbarButton = document.querySelector(".navbar-button");
 
