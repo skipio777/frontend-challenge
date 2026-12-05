@@ -28,6 +28,7 @@ body {
 }
 header {
   display: flex;
+  position: relative;
   justify-content: space-between;
   padding: 24px;
   width: 100%;
@@ -69,14 +70,17 @@ p {
   outline-offset: 1px;
   outline: solid 3px var(--white);
 }
-.navbar-on {
-  display: flex;
+.navbar-panel {
+  display: none;
+  position: absolute;
+  top: 73px;
+  left: 0px;
   flex-direction: column;
   justify-content: center;
   padding: 32px;
   width: 100%;
   min-height: 342px;
-  border: solid 1px var(--blue-400);
+  background-color: var(--blue-700);
 }
 .navbar-menu {
   display: flex;
@@ -87,12 +91,26 @@ p {
   width: 100%;
   list-style: none;
 }
-.navbar-menu-heading {
+.navbar-link {
   font-size: 2rem;
   font-weight: 500;
   line-height: 1.6;
   letter-spacing: -2px;
+  text-decoration-line: none;
   color: var(--white);
+}
+.navbar-link:hover,
+.navbar-link:focus-visible {
+  text-decoration-line: underline;
+}
+.navbar-overlay {
+  display: none;
+  position: fixed;
+  top: 73px;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+  background-color: hsl(0, 0%, 0%, 25%);
 }
 .container-stat {
   display: flex;
@@ -124,6 +142,13 @@ p {
   font-size: 1.0625rem;
   line-height: 1.65;
 }
+.is-open .navbar-panel {
+  display: flex;
+}
+.is-open .navbar-overlay {
+  display: block;
+}
+
 .stat-content {
   display: flex;
   flex-direction: column;
@@ -189,10 +214,23 @@ p {
   .stat-header-content {
     padding: 94px 0;
     gap: 40px;
-    max-width: 397px;
+    max-width: 400px;
   }
   .stat-header-title {
     font-size: 3.75rem;
+  }
+  .navbar-panel {
+    justify-content: flex-start;
+    position: fixed;
+    left: auto;
+    right: 0;
+    bottom: 0;
+    padding: 48px;
+    width: 396px;
+  }
+  .navbar-menu {
+    justify-content: right;
+    text-align: right;
   }
   .stat-content {
     padding: 32px;
