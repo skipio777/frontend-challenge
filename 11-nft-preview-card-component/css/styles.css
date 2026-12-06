@@ -1,0 +1,143 @@
+:root {
+  --blue-500: hsl(215, 51%, 70%);
+  --blue-950: hsl(217, 54%, 11%);
+  --blue-900: hsl(216, 50%, 16%);
+  --blue-800: hsl(215, 32%, 27%);
+  --cyan-400: hsl(178, 100%, 50%);
+  --white: hsl(0, 0%, 100%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 24px;
+  min-height: 100vh;
+  font-family: "Outfit", sans-serif;
+  font-size: 1.125rem;
+  background-color: var(--blue-950);
+}
+hr {
+  margin: 24px 0;
+  height: 1px;
+  border: 0;
+  background-color: var(--blue-800);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  gap: 24px;
+  max-width: 350px;
+  background-color: var(--blue-900);
+  border-radius: 15px;
+}
+.card__image {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  border-radius: 8px;
+}
+.card__image-base {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.card__image-overlay {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: hsl(178, 100%, 50%, 50%);
+  opacity: 0;
+}
+.card__image-overlay:hover,
+.card__image:focus-visible .card__image-overlay {
+  opacity: 1;
+}
+.card__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.card__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.card__title {
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: var(--white);
+}
+.card__link {
+  text-decoration: none;
+  color: var(--white);
+}
+.card__link:hover,
+.card__link:focus-visible {
+  color: var(--cyan-400);
+}
+.card__description {
+  font-size: 1.125rem;
+  font-weight: 300;
+  line-height: 1.45;
+  color: var(--blue-500);
+}
+.card__info {
+  display: flex;
+  justify-content: space-between;
+}
+.card__info-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.card__value-icon {
+  display: block;
+  width: 11px;
+  height: 18px;
+}
+.card__value-text {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--cyan-400);
+}
+.card__deadline-icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+}
+.card__deadline-text {
+  font-size: 1rem;
+  color: var(--blue-500);
+}
+.card__profile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.card__profile-image {
+  display: block;
+  width: 33px;
+  border: solid 1px var(--white);
+  border-radius: 50%;
+}
+.card__profile-meta {
+  color: var(--blue-500);
+}

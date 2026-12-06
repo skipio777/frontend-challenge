@@ -27,11 +27,20 @@
   <body>
     <main>
       <div class="card">
-        <img
-          class="card__image"
-          src="./images/image-equilibrium.jpg"
-          alt="A transparent glass cube balanced on one corner"
-        />
+        <a class="card__image" href="#">
+          <img
+            class="card__image-base"
+            src="./images/image-equilibrium.jpg"
+            alt="A transparent glass cube balanced on one corner"
+          />
+          <div class="card__image-overlay">
+            <img
+              class="card__image-overlay-icon"
+              src="./images/icon-view.svg"
+              alt=""
+            />
+          </div>
+        </a>
         <div class="card__details">
           <div class="card__stat">
             <div class="card__text">
@@ -43,20 +52,25 @@
               </p>
             </div>
             <div class="card__info">
-              <div class="card__value">
+              <div class="card__info-content">
                 <img
-                  class="card__icon"
+                  class="card__value-icon"
                   src="./images/icon-ethereum.svg"
                   alt=""
                 />
                 <p class="card__value-text">0.041 ETH</p>
               </div>
-              <div class="card__deadline">
-                <img class="card__icon" src="./images/icon-clock.svg" alt="" />
+              <div class="card__info-content">
+                <img
+                  class="card__deadline-icon"
+                  src="./images/icon-clock.svg"
+                  alt=""
+                />
                 <p class="card__deadline-text">3 days left</p>
               </div>
             </div>
           </div>
+          <hr />
           <div class="card__profile">
             <img
               class="card__profile-image"
