@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | NFT preview card component</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+
+  <body>
+    <main>
+      <div class="card">
+        <img
+          class="card__image"
+          src="./images/image-equilibrium.jpg"
+          alt="A transparent glass cube balanced on one corner"
+        />
+        <div class="card__details">
+          <div class="card__stat">
+            <div class="card__text">
+              <h1 class="card__title">
+                <a class="card__link" href="#">Equilibrium #3429</a>
+              </h1>
+              <p class="card__description">
+                Our Equilibrium collection promotes balance and calm.
+              </p>
+            </div>
+            <div class="card__info">
+              <div class="card__value">
+                <img
+                  class="card__icon"
+                  src="./images/icon-ethereum.svg"
+                  alt=""
+                />
+                <p class="card__value-text">0.041 ETH</p>
+              </div>
+              <div class="card__deadline">
+                <img class="card__icon" src="./images/icon-clock.svg" alt="" />
+                <p class="card__deadline-text">3 days left</p>
+              </div>
+            </div>
+          </div>
+          <div class="card__profile">
+            <img
+              class="card__profile-image"
+              src="./images/image-avatar.png"
+              alt=""
+            />
+            <p class="card__profile-meta">
+              Creation of
+              <a class="card__link" href="#">Jules Wyvern</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
