@@ -14,3 +14,4 @@
 | 08 | Stats preview card component | [code](./08-stats-preview-card-component) | [live](https://skipio777.github.io/frontend-challenge/08-stats-preview-card-component/) |
 | 09 | Social proof section | [code](./09-social-proof-section) | [live](https://skipio777.github.io/frontend-challenge/09-social-proof-section/) |
 | 10 | Grid landing page | [code](./10-grid-landing-page) | [live](https://skipio777.github.io/frontend-challenge/10-grid-landing-page/) |
+| 11 | NFT preview card component | [code](./11-nft-preview-card-component) | [live](https://skipio777.github.io/frontend-challenge/11-nft-preview-card-component/) |
