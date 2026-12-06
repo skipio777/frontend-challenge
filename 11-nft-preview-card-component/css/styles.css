@@ -27,40 +27,32 @@ body {
   font-size: 1.125rem;
   background-color: var(--blue-950);
 }
-hr {
-  margin: 24px 0;
-  height: 1px;
-  border: 0;
-  background-color: var(--blue-800);
-}
 
 .card {
   display: flex;
   flex-direction: column;
-  padding: 24px;
   gap: 24px;
   max-width: 350px;
+  padding: 24px;
   background-color: var(--blue-900);
   border-radius: 15px;
 }
 .card__image {
   position: relative;
   overflow: hidden;
-  width: 100%;
   border-radius: 8px;
 }
 .card__image-base {
   display: block;
   width: 100%;
-  height: 100%;
 }
 .card__image-overlay {
   position: absolute;
+  top: 0;
+  left: 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  top: 0;
-  left: 0;
   width: 100%;
   height: 100%;
   background-color: hsl(178, 100%, 50%, 50%);
@@ -70,7 +62,7 @@ hr {
 .card__image:focus-visible .card__image-overlay {
   opacity: 1;
 }
-.card__stat {
+.card__summary {
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -94,7 +86,6 @@ hr {
   color: var(--cyan-400);
 }
 .card__description {
-  font-size: 1.125rem;
   font-weight: 300;
   line-height: 1.45;
   color: var(--blue-500);
@@ -103,29 +94,25 @@ hr {
   display: flex;
   justify-content: space-between;
 }
-.card__info-content {
+.card__info-item {
   display: flex;
   align-items: center;
   gap: 8px;
-}
-.card__value-icon {
-  display: block;
-  width: 11px;
-  height: 18px;
 }
 .card__value-text {
   font-size: 1rem;
   font-weight: 600;
   color: var(--cyan-400);
 }
-.card__deadline-icon {
-  display: block;
-  width: 16px;
-  height: 16px;
-}
 .card__deadline-text {
   font-size: 1rem;
   color: var(--blue-500);
+}
+.card__divider {
+  margin: 24px 0;
+  height: 1px;
+  border: 0;
+  background-color: var(--blue-800);
 }
 .card__profile {
   display: flex;
@@ -133,7 +120,6 @@ hr {
   gap: 16px;
 }
 .card__profile-image {
-  display: block;
   width: 33px;
   border: solid 1px var(--white);
   border-radius: 50%;
