@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Order summary card</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <img
+        class="card__illustration"
+        src="./images/illustration-hero.svg"
+        alt=""
+      />
+
+      <div class="card__content">
+        <div class="card__header">
+          <h1 class="card__title">Order Summary</h1>
+          <p class="card__text">
+            You can now listen to millions of songs, audiobooks, and podcasts on
+            any device anywhere you like!
+          </p>
+        </div>
+        <div class="card__choice">
+          <div class="card__choice-item">
+            <img
+              class="card__choice-icon"
+              src="./images/icon-music.svg"
+              alt=""
+            />
+            <div class="card__choice-text">
+              <p class="card__choice-label">Annual Plan</p>
+              <p class="card__choice-value">$59.99/year</p>
+            </div>
+          </div>
+          <a class="card__choice-link" href="#">Change</a>
+        </div>
+        <div class="card__actions">
+          <button class="card__button card__button--primary">
+            Proceed to Payment</button
+          ><button class="card__button card__button--secondary">
+            Cancel Order
+          </button>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
