@@ -15,3 +15,4 @@
 | 09 | Social proof section | [code](./09-social-proof-section) | [live](https://skipio777.github.io/frontend-challenge/09-social-proof-section/) |
 | 10 | Grid landing page | [code](./10-grid-landing-page) | [live](https://skipio777.github.io/frontend-challenge/10-grid-landing-page/) |
 | 11 | NFT preview card component | [code](./11-nft-preview-card-component) | [live](https://skipio777.github.io/frontend-challenge/11-nft-preview-card-component/) |
+| 12 | Order summary component | [code](./12-order-summary-component) | [live](https://skipio777.github.io/frontend-challenge/12-order-summary-component/) |
