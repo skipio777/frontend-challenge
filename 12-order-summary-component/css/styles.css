@@ -1,0 +1,136 @@
+:root {
+  --white: #ffffff;
+  --blue-100: hsl(225, 100%, 94%);
+  --blue-700: hsl(245, 75%, 52%);
+  --blue-50: hsl(225, 100%, 98%);
+  --gray-600: hsl(224, 23%, 55%);
+  --blue-950: hsl(223, 47%, 23%);
+  --purple-500: hsl(245, 83%, 68%);
+}
+/* Mobile: 375px, Desktop: 1440p */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  padding: 72px 24px;
+  min-height: 100vh;
+  font-family: "Red Hat Display", sans-serif; /* Weights: 500, 700, 900 */
+  background-color: var(--blue-100);
+  background-image: url("../images/pattern-background-mobile.svg");
+  background-repeat: no-repeat;
+}
+p {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 26px;
+  gap: 32px;
+  border-radius: 20px;
+  background-color: var(--white);
+  overflow: hidden;
+  box-shadow: 0px 40px 40px -20px rgba(13, 48, 189, 0.1518);
+}
+.card__content {
+  display: flex;
+  flex-direction: column;
+  margin: 0 24px;
+  gap: 24px;
+}
+.card__header {
+  display: flex;
+  flex-direction: column;
+  margin: 0 8px;
+  gap: 16px;
+  text-align: center;
+}
+.card__title {
+  font-size: 1.375rem;
+  font-weight: 900;
+  line-height: 1.35;
+  color: var(--blue-950);
+}
+.card__text {
+  color: var(--gray-600);
+}
+.card__choice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-radius: 11px;
+  background-color: var(--blue-50);
+}
+.card__choice-item {
+  display: flex;
+  gap: 16px;
+}
+.card__choice-text {
+  display: flex;
+  flex-direction: column;
+}
+.card__choice-icon {
+  width: 48px;
+  height: 48px;
+}
+.card__choice-label {
+  font-weight: 900;
+  color: var(--blue-950);
+}
+.card__choice-value {
+  color: var(--gray-600);
+}
+.card__choice-link {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--blue-700);
+  text-decoration: none;
+}
+.card__choice-link:hover,
+.card__choice-link:focus-visible {
+  color: var(--purple-500);
+}
+.card__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.card__button {
+  border: none;
+  background-color: transparent;
+  font: inherit;
+  font-weight: 900;
+  cursor: pointer;
+}
+.card__button--primary {
+  height: 50px;
+  border-radius: 11px;
+  background-color: var(--blue-700);
+  box-shadow: 0px 20px 20px 0px rgba(56, 42, 225, 0.1903);
+  color: var(--white);
+}
+.card__button--primary:hover,
+.card__button--primary:focus-visible {
+  background-color: var(--purple-500);
+}
+.card__button--secondary {
+  color: var(--gray-600);
+}
+.card__button--secondary:hover,
+.card__button--secondary:focus-visible {
+  color: var(--blue-950);
+}
+@media (max-width: 600px) {
+}
